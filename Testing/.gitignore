@@ -1,5 +1,0 @@
-# .gitignore
-*.tfvars
-.terraform/
-terraform.tfstate*
-variable.tf 
